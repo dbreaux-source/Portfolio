@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio - Interactive</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="interactive.js" defer></script>
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <header id="home">
+        <h1>My Portfolio</h1>
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="projects.html">Projects/Work</a></li>
+                <li><a href="about.html">About/Contact</a></li>
+                <li><a href="interactive.html" aria-current="page">Interactive</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main" class="interactive-grid">
+        <section class="card full-width">
+            <h2>Fun Fact Button</h2>
+            <p id="fact-text" aria-live="polite">Click the button to learn something about me.</p>
+            <button type="button" id="fact-button" class="button">Show a fact</button>
+        </section>
+
+        <section class="card">
+            <h2>Live Name Preview</h2>
+            <label for="name-input">Type your name</label>
+            <input type="text" id="name-input" autocomplete="off">
+            <p id="name-preview">Hello, stranger!</p>
+            <p id="name-status" aria-live="polite"></p>
+        </section>
+
+        <section class="card">
+            <h2>My Learning Goals</h2>
+            <form id="goal-form" novalidate>
+                <label for="goal-input">New goal</label>
+                <input type="text" id="goal-input" autocomplete="off" aria-describedby="goal-error">
+                <p class="error-message" id="goal-error" hidden></p>
+                <button type="submit" class="button">Add goal</button>
+            </form>
+            <ul id="goal-list"></ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Dustin's Portfolio</p>
+    </footer>
+</body>
+</html>
