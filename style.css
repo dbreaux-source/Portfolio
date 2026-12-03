@@ -250,3 +250,22 @@ button.button { border: 0; font: inherit; font-weight: 600; cursor: pointer; }
 .github-profile { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2); }
 .github-profile img { border-radius: 50%; }
 .github-profile p { margin: 0 0 var(--space-1); }
+
+/* ---------- Feedback form ---------- */
+input[type="tel"], select {
+  width: 100%;
+  padding: var(--space-1) var(--space-2);
+  font: inherit;
+  color: var(--color-text);
+  background: #fff;
+  border: 2px solid #6b7280;
+  border-radius: 8px;
+}
+
+.hint { margin: 0 0 var(--space-1); color: #4b5563; font-size: 0.9rem; }
+
+input[aria-invalid="true"],
+select[aria-invalid="true"],
+textarea[aria-invalid="true"] {
+  border: 3px solid #b42318;
+}
