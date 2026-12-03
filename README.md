@@ -6,7 +6,9 @@
 - Added `aria-current="page"` and an underline to the current nav link.
 - Changed the focus outline to dark on light backgrounds so it passes the 3:1 contrast minimum.
 - Added labels, a fieldset/legend, and text-based error messages to the contact form.
-
+Added a show/hide button on each project card that updates aria-expanded and toggles the details without reloading the page.
+Added JavaScript validation to the contact form that shows error messages in the page, moves focus to the first error, and clears each error when the user fixes it.
+Added a fetch() call to GitHub's API that displays my profile card, with a fallback message if the request fails.
 ## Color contrast
 All text and background pairs pass WCAG AA (checked with the WebAIM Contrast Checker).
 
